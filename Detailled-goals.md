@@ -1,5 +1,6 @@
 # Detailled Goals
 
+- [X] Users/Roles 
 - [ ] Analyze Network Unit 
  - [ ] Determine manufacturer
  - [ ] Determine product
@@ -9,10 +10,18 @@
 - [ ] SNMP collector
 - [ ] Network Graphing
 - [ ] Network Monitoring
+ - [ ] Uptime
+ - [ ] Bandwith
 - [ ] Network Map
 - [ ] Network History/Research
+ - [ ] Ports
+ - [ ] Routes
 - [ ] Service Monitoring
 - [ ] Visual Configuration (simple)
 - [ ] Config Backup & History
 - [ ] Auto-Discovery
 - [ ] Various Network Tools
+- [ ] Organizations
+- [ ] Location/Map
+- [ ] Procedures (custom scripts)
+- [ ] Equipement Web Console
