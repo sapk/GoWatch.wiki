@@ -5,6 +5,7 @@
  - [ ] Determine manufacturer
  - [ ] Determine product
  - [ ] List interfaces (phy/virt)
+ - [ ] Scan open ports
  - [ ] List IPs (phy/virt)
  - [ ] Retrieve routing table
 - [ ] SNMP collector
@@ -25,3 +26,8 @@
 - [ ] Location/Map
 - [ ] Procedures (custom scripts)
 - [ ] Equipement Web Console
+- [ ] Alarms
+ - [ ] Changes (open ports,...)
+ - [ ] Unresponsivness (ping, services)
+ - [ ] Charges (by snmp)
+ - [ ] Process (by snmp)
