@@ -27,7 +27,8 @@
 - [ ] Procedures (custom scripts)
 - [ ] Equipement Web Console
 - [ ] Alarms
- - [ ] Changes (open ports,...)
+ - [ ] Changes (open ports, interfaces, ...)
  - [ ] Unresponsivness (ping, services)
  - [ ] Charges (by snmp)
  - [ ] Process (by snmp)
+ - [ ] Connections (by snmp)
