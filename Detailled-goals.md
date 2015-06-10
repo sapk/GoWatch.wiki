@@ -26,6 +26,7 @@
 - [ ] Location/Map
 - [ ] Procedures (custom scripts)
 - [ ] Equipement Web Console
+- [ ] Group by conditions (ip network, sub-domain, vlan number, or junction of muliples...)
 - [ ] Alarms
  - [ ] Changes (open ports, interfaces, ...)
  - [ ] Unresponsivness (ping, services)
